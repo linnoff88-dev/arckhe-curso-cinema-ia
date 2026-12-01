@@ -1,4 +1,4 @@
-﻿# Estilos e Cinema: Seedance + Higgsfield v6.2
+# Estilos e Cinema: Seedance + Higgsfield v6.2
 
 Curso gratuito com 9 aulas em 3 mÃ³dulos. Estilo OSWork v6.2. Reconstruir: `python3 montar.py`. Fontes editoriais em `context/`.
 
@@ -6,7 +6,7 @@ As imagens sÃ£o ilustraÃ§Ãµes Codex, nÃ£o resultados de Seedance ou Cine
 
 ## English / EspaÃ±ol
 
-[English](https://inematds.github.io/curso-estilos-cinema-ia/en/) Â· [EspaÃ±ol](https://inematds.github.io/curso-estilos-cinema-ia/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-estilos-cinema-ia/en/) Â· [EspaÃ±ol](https://linnoff88-dev.github.io/arckhe-curso-estilos-cinema-ia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraÃ§Ãµes originais compartilhadas; progresso e anotaÃ§Ãµes separados por idioma.
 
@@ -22,14 +22,14 @@ Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos s
 
 EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o simuladas, nÃ£o testes com alunos reais.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ
 
 - [Ficha completa deste curso](https://www.inema.club/cursos/293-estilos-e-cinema-seedance-higgsfield-v6-2/)
 - [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+<!-- /arckhe-backlink:v1 -->
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
