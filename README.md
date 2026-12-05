@@ -25,9 +25,9 @@ EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o sim
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/293-estilos-e-cinema-seedance-higgsfield-v6-2/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/)
 <!-- /arckhe-backlink:v1 -->
 
 ---
